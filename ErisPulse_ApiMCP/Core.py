@@ -425,6 +425,7 @@ class Main(BaseModule):
     def get_meta() -> ModuleMeta:
         """模块元信息"""
         return ModuleMeta(
+            min_sdk_version="2.10.0",
             name="ApiMCP",
             description="MCP 网关：经 MCP（Model Context Protocol）向 AI 客户端开放收发消息、模块调用、模块/适配器管理与事件流观测",
             version=Main.MODULE_VERSION,
