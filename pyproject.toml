@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ErisPulse-ApiMCP"
-version = "0.1.0"
+version = "0.1.1"
 description = "ErisPulse MCP 网关模块 - 将 ErisPulse 运行时能力(收发消息/模块调用/适配器管理/事件流)经 Model Context Protocol 开放给 AI 客户端"
 requires-python = ">=3.10"
 license = { text = "MIT" }

@@ -11,4 +11,6 @@ tools 经 HTTP 转发到机器人。
 
 from .Core import Main
 
+__version__ = "0.1.1"
+
 __all__ = ["Main"]
